@@ -1,0 +1,40 @@
+[
+    {
+      "id": 1,
+      "name": "PREDICTION AND CLASSIFICATION OF SEVERITY OF DIABETIC RETINOPATHY",
+      "description": "Developed an ensemble deep learning model combining multi-branch CNN with transfer learning and 2D CNN to detect and classify diabetic retinopathy from retinal fundus images with 95% accuracy, addressing a critical healthcare challenge affecting over 93 million people globally.\nApplied CLACHE preprocessing to enhance image contrast and quality, improving model performance on a dataset of high-resolution retinal images.\nPerformed data augmentation (rotation, mirroring) using Scikit-Image to balance classes and reduce noise, and deployed the model on a Kaggle notebook for efficient training and evaluation with TensorFlow.\nTechnologies: Python, TensorFlow, Scikit-Image, NumPy, Pandas, Kaggle Notebooks.",
+      "code": "kaggle.com/code/godwink14/daibetic-retinopathy"
+    },
+    {
+      "id": 2,
+      "name": "AI-BASED FINANCE APP",
+      "description": " An AI-powered financial management platform designed to help users track, analyze, and optimize their spending with real-time insights. Key features include advanced analytics, a smart receipt scanner for automatic data extraction, intelligent budget planning, monthly budget reports on email and support for multiple accounts \nTechnologies Used: Next.js, React, Prisma ORM, Google Generative AI(GE, Inngest, Resend",
+      "image": "/ai-based-finance.png",
+      "live": "https://ai-finance-pied.vercel.app/",
+      "code": "https://github.com/GODWIN-projects/Ai-finance.git"
+    },
+    {
+        "id": 3,
+        "name": "RAG",
+        "description": "A local, privacy-friendly Retrieval-Augmented Generation (RAG) chatbot powered by LangChain, Ollama, and ChromaDB. This app lets you ingest PDF, TXT, or Markdown files into a local vector store and ask questions using a local language model.\n Used ollama mistral as base model, RAG ingestion pipeline using Langchain and CromaDB as vector store",
+        "code": "https://github.com/GODWIN-projects/Climate_change_RAG.git"
+    },
+    {
+        "id": 4,
+        "name": "SENTIMENT ANALYSIS OF SOCIAL MEDIA COMMENTS",
+        "description": "Developed a model to classify soccial media comments as positive or negative. \nDeployed the model on stremlit for user access. \nAchieved 93% accuracy with the results. \nTechnologies Used: Python, Streamlit, Machine learning algorithms ",
+        "image": "/stentiment_analysis.png",
+        "live": "https://godwin-twittersentimentanalysis.streamlit.app/",
+        "code": "https://github.com/GODWIN-projects/TwitterSentimentAnalysis.git"
+
+    },
+    {
+        "id": 5,
+        "name": "MERN STACK BLOG APP",
+        "description": "A full-stack blog application developed using the MERN stack.The application allows users to perform CRUD operations on blog posts and includes user authentication for secure access. It is deployed on Render, ensuring accessibility and scalability \nTechnologies Used: MongoDB, Express, React, Node js, Render, Firebase",
+        "image": "/mern_blog.png",
+        "live" : "https://first-blog-obk8.onrender.com/",
+        "code": "https://github.com/GODWIN-projects/mern-blog.git"
+    }
+    
+  ]

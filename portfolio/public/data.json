@@ -1,0 +1,42 @@
+ {
+        "skills": 
+        {
+            "AI\\ML": "Machine Learning (Scikit-learn,TensorFlow), Deep Learning,NLP, Feature Engineering, ModelOptimization",
+            "PROGRAMMING": "Python, JavaScript, SQL",
+            "FRONTEND": "Next.js, React.js, Streamlit,HTML, CSS, Tailwind CSS",
+            "BACKEND": "Node.js, Express, Prisma ORM",
+            "DATABASE": "MongoDB, PostgreSQL,ChromaDB",
+            "TOOLS & PLATFORMS": "Git, VS Code, ChatGPT, Cursor,Render, Vercel, Jupyter, KaggleNotebooks, Google Colab",
+            "OTHERS": "Data Structures & Algorithms,Data Visualization (Matplotlib,Seaborn), Data Cleaning"
+        },
+        
+        "education": [
+          
+            {
+                "degree":"B.TECH AI & DS",
+                "institute": "Jeppiaar Institute of Technology",
+                "year": "2021-2025",
+                "score": "8.6 CGPA"
+            },
+            {
+                "degree": "HSC",
+                "institute": "Santhome Higher Secondary School",
+                "year": "2020-2021",
+                "score": "89.71%"
+            },
+            {
+                "degree": "SSLC",
+                "institute": "Santhome Higher Secondary School",
+                "year": "2018-2019",
+                "score": "88.2%"
+            }
+        ],
+
+        "internship": 
+        {
+            "role": "Machine Learning Intern",
+            "organization": "DLK Technologies",
+            "duration": "19/06/2023 - 25/09/2023",
+            "description": "Built a sentiment analysis model using Scikit-learn and NLTK, achieving 90% accuracy in classifying customer feedback from a 50,000-record dataset.\nCollaborated with a team of 5 to integrate ML models into a web application using Flask, enabling real-time predictions for end-users.\nConducted exploratory data analysis with Pandas and NumPy, identifying key features that improved model performance by 10% through feature engineering."
+        }
+    }
